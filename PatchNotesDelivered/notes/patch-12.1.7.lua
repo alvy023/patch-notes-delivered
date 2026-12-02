@@ -31,50 +31,50 @@ PatchNotesDelivered_Notes_1217 = {
             date = "2026-11-30",
             text = [=[
 Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the
-      Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk
-      through the stories that shaped Azeroth in Midnight: Echoes of the Worldcore.
+Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk
+through the stories that shaped Azeroth in Midnight: Echoes of the Worldcore.
 
 STORY CAMPAIGN: THE RETURN TO DORNOGAL
 
 [[img:4]]
 
     The Worldcore has been breached by Xal’atath, and the only way to it is through
-      the damaged Coreway in Dornogal. Help Arator, Brinthe, Dagran, and Brann unravel
-      how to access the Coreway—and the Worldcore beyond.
+    the damaged Coreway in Dornogal. Help Arator, Brinthe, Dagran, and Brann unravel
+    how to access the Coreway—and the Worldcore beyond.
 
 TALES TAKE A DARK TURN IN TALEBOUND
 
     Prepare to be drawn into the macabre world of Talebound, where you become part of
-      the dark chronicles of a mysterious Storyteller, chillingly brought to life in a
-      new PvE action RPG game mode.
+    the dark chronicles of a mysterious Storyteller, chillingly brought to life in a
+    new PvE action RPG game mode.
 
 GETTING THE GRIM GOODS
 
 [[img:5]]
 
     Outfit yourself with a dark trove of cosmetic rewards using Bound Silver, a
-      Warband-bound currency earned by completing quests, achievements, and progress in
-      the Tales of the Storyteller.
+    Warband-bound currency earned by completing quests, achievements, and progress in
+    the Tales of the Storyteller.
 
     Along the way, you’ll also collect Ducats, which can be converted into the
-      resources needed to progress through Talebound, and Bound Silver. Once your tale
-      is complete, return to Quillgrave to trade in your Ducats for Bound Silver and
-      other rewards for your efforts.
+    resources needed to progress through Talebound, and Bound Silver. Once your tale
+    is complete, return to Quillgrave to trade in your Ducats for Bound Silver and
+    other rewards for your efforts.
 
     Spend your Bound Silver on transmog sets, mounts, and other cosmetic rewards
-      through the Talebound store, accessible from the character selection screen or
-      the Game Menu, or by visiting Nib in Quillgrave.
+    through the Talebound store, accessible from the character selection screen or
+    the Game Menu, or by visiting Nib in Quillgrave.
 
 A FRESH SET OF LOREWALKING QUESTS
 
 [[img:6]]
 
     Meet with Apprentice Lorewalker Li Li Stormstout in Stormwind, Orgrimmar, or
-      Silvermoon City to experience iconic lore moments in Azeroth as part of the Echoes
-      of the Worldcore content update.
+    Silvermoon City to experience iconic lore moments in Azeroth as part of the Echoes
+    of the Worldcore content update.
 
     Players level 10 and above can explore four storylines, carefully curated by
-      Li Li, to learn more about these characters:
+    Li Li, to learn more about these characters:
 
     • Jaina: Jaina Proudmoore is one of the most powerful human mages on Azeroth, and
       her story has been filled with loss, struggle, and triumph. How has the Daughter
@@ -90,45 +90,45 @@ A FRESH SET OF LOREWALKING QUESTS
       world's future?
 
     Apprentice Lorewalker Li Li Stormstout will guide you through the stories she has
-      to share. You can ask questions about key elements of the story whenever you'd
-      like by clicking the Ask a Question button in the Lorewalking UI just below the
-      minimap. You can also exit the story at any time by clicking the X in the UI.
+    to share. You can ask questions about key elements of the story whenever you'd
+    like by clicking the Ask a Question button in the Lorewalking UI just below the
+    minimap. You can also exit the story at any time by clicking the X in the UI.
 
     You can repeat these experiences as many times as you like. Please note that while
-      Lorewalking, you won’t be able to undertake or progress through any other quests.
-      However, you can pause Lorewalking and return to it at any time to continue your
-      journey through the story. If you start a different Lorewalking story before
-      finishing the first, all progress will be reset.
+    Lorewalking, you won’t be able to undertake or progress through any other quests.
+    However, you can pause Lorewalking and return to it at any time to continue your
+    journey through the story. If you start a different Lorewalking story before
+    finishing the first, all progress will be reset.
 
 TAKE SOME TIME FOR TURBULENT TIMEWAYS
 
 [[img:7]]
 
     Once more, the Bronze Dragonflight has discovered growing disturbances in the
-      Timeways, as several rapidly intersect our own.
+    Timeways, as several rapidly intersect our own.
 
     Turbulent Timeways begins at the launch of Echoes of the Worldcore and lasts eight
-      weeks. Players can earn the Markeet of the Infinite Skyriding Mount by completing
-      the Master of the Turbulent Timeways VI achievement, awarded to champions who
-      maintain Mastery of the Timeways for any four weeks during the event.
+    weeks. Players can earn the Markeet of the Infinite Skyriding Mount by completing
+    the Master of the Turbulent Timeways VI achievement, awarded to champions who
+    maintain Mastery of the Timeways for any four weeks during the event.
 
     And there’s never been a better time to decorate with fresh Housing Decor items
-      added to the Timewalking vendors.
+    added to the Timewalking vendors.
 
     Completing a Timewalking dungeon grants Knowledge of the Timeways, a 5% stacking
-      buff. After completing four Timewalking dungeons, the buff will upgrade to Mastery
-      of Timeways, granting 30% experience gain for the duration of the buff.
+    buff. After completing four Timewalking dungeons, the buff will upgrade to Mastery
+    of Timeways, granting 30% experience gain for the duration of the buff.
 
     Also, for a limited time, the Timewalking quests in Silvermoon City from Archmage
-      Aethas Sunreaver will offer increased rewards—an all-new Heroic-level Cache of
-      Quel'Thalas Treasures.
+    Aethas Sunreaver will offer increased rewards—an all-new Heroic-level Cache of
+    Quel'Thalas Treasures.
 
 THE OMNIUM FOLIO EXPANDS
 
 [[img:8]]
 
     With the Echoes of the Worldcore content update, players can earn two additional
-      Motes of Omnial Inquiry, and two additional runes have been added:
+    Motes of Omnial Inquiry, and two additional runes have been added:
 
     • Rune of Empowerment
         > Your Rune of Critical Power/Burning Haste/Masterful Cunning/Versatile Warrior
@@ -142,8 +142,8 @@ THE OMNIUM FOLIO EXPANDS
           health split among allies within 10 yards.
 
     You can learn more about the Sunstrider Omnium and its history by speaking with
-      Magister Umbric, Grand Magister Rommath, or Custodian Veldharin in the Lycaneum on
-      the Isle of Quel’Danas.
+    Magister Umbric, Grand Magister Rommath, or Custodian Veldharin in the Lycaneum on
+    the Isle of Quel’Danas.
 
 HOUSING
 
