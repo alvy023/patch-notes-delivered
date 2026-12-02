@@ -27,6 +27,7 @@ notes/patch-12.0.5.lua
 notes/patch-12.0.7.lua
 notes/patch-12.1.0.lua
 notes/patch-12.1.5.lua
+notes/patch-12.1.7.lua
 
 # Core Addon Files
 PatchNotesWindow.lua
