@@ -1069,9 +1069,5 @@ WARBAND REPUTATION
           cost reduced by 10.
     ]=],
     addonChanges = {
-        {
-            date = "October 14, 2026",
-            text = [["Working on Forever support..."]]
-        }
     },
 }
