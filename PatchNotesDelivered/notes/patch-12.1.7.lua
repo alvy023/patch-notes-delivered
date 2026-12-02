@@ -28,7 +28,7 @@ PatchNotesDelivered_Notes_1217 = {
     },
     gameChangesPatch = {
         {
-            date = "2026-11-30",
+            date = "December 1, 2026",
             text = [=[
 Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the
 Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk
