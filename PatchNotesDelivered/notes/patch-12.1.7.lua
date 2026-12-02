@@ -25,7 +25,10 @@ PatchNotesDelivered_Notes_1217 = {
     -- Reference an image inline within text by putting "[[img:1]]" on its own line,
     -- matching the token above.
     gameChangesHotfixes = {
-        "Surely all the bugs are in Forever?"
+        {
+            date = "December 1, 2026",
+            text = "Surely all the bugs are in Forever?"
+        }
     },
     gameChangesPatch = {
         {
@@ -177,10 +180,10 @@ USER INTERFACE AND ACCESSIBILITY
             ]=],
             images = {
                 { token = "4", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\4.png", width = 1920, height = 1080 },
-                { token = "5", path = "Interface\\AddOns\PatchNotesDelivered\\media\\12.1.7\\5.png", width = 1920, height = 1080 },
+                { token = "5", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\5.png", width = 1920, height = 1080 },
                 { token = "6", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\6.png", width = 1920, height = 1080 },
                 { token = "7", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\7.png", width = 1920, height = 1080 },
-                { token = "8", path = "Interface\\AddOns\PatchNotesDelivered\\media\\12.1.7\\8.png", width = 1920, height = 1080 },
+                { token = "8", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\8.png", width = 1920, height = 1080 },
             },
         },
     },
