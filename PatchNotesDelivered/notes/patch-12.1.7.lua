@@ -27,7 +27,7 @@ PatchNotesDelivered_Notes_1217 = {
     gameChangesHotfixes = {
         {
             date = "December 1, 2026",
-            text = "Surely all the bugs are in Forever?"
+            text = "    Surely all the bugs are in Forever?"
         }
     },
     gameChangesPatch = {
@@ -214,5 +214,9 @@ USER INTERFACE AND ACCESSIBILITY
     warriorChangesPatch = [[
     ]],
     addonChanges = {
+        {
+            date = "December 1, 2026",
+            text = "    Nothing here yet..."
+        }
     },
 }
