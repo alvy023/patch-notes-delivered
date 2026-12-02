@@ -10,7 +10,7 @@
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
     build = "71238",
-    hotfix = 1,
+    hotfix = 0,
     -- gameChangesHotfixes/gameChangesPatch/addonChanges are arrays of dated entries,
     -- newest first:
     --     {
