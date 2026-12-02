@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Patch Notes Delivered
 ## Notes: Displays patch notes on login and notifies of new versions.
 ## Author: alvy023
