@@ -174,13 +174,13 @@ USER INTERFACE AND ACCESSIBILITY
     • Void Elf Demon Hunter skin tone colors have been reordered in
       Character Customization.
             ]=],
-        images = {
-            { token = "4", path = "Interface\AddOns\PatchNotesDelivered\media\12.1.7\4.png", width = 1920, height = 1080 },
-            { token = "5", path = "Interface\AddOns\PatchNotesDelivered\media\12.1.7\5.png", width = 1280, height = 720 },
-            { token = "6", path = "Interface\AddOns\PatchNotesDelivered\media\12.1.7\6.png", width = 1920, height = 1080 },
-            { token = "7", path = "Interface\AddOns\PatchNotesDelivered\media\12.1.7\7.png", width = 1920, height = 1080 },
-            { token = "8", path = "Interface\AddOns\PatchNotesDelivered\media\12.1.7\8.png", width = 2400, height = 1350 },
-        },
+            images = {
+                { token = "4", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\4.png", width = 1920, height = 1080 },
+                { token = "5", path = "Interface\\AddOns\PatchNotesDelivered\\media\\12.1.7\\5.png", width = 1280, height = 720 },
+                { token = "6", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\6.png", width = 1920, height = 1080 },
+                { token = "7", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\12.1.7\\7.png", width = 1920, height = 1080 },
+                { token = "8", path = "Interface\\AddOns\PatchNotesDelivered\\media\\12.1.7\\8.png", width = 2400, height = 1350 },
+            },
         },
     },
     deathKnightChangesPatch = [[

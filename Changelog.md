@@ -10,7 +10,7 @@ and this project adheres to a specific versioning schema: `A.B.C` where:
 
 ## [2.12.105] - 2026-12-01
 ### Added
-- Added 12.1.7 patch notes for Echoes of the Worldcore Content Update Notes
+- Added 12.1.7 patch notes for Echoes of the Worldcore Content Update
 ### Changed
 - Updated TOC to 2.12.105
 
