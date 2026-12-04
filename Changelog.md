@@ -8,6 +8,14 @@ and this project adheres to a specific versioning schema: `A.B.C` where:
 - **B** (Game Major): Tracks the WoW Game’s Major version (e.g., 12 in 12.0.0).
 - **C** (Iteration): Increments on every release update (Minor, Patch, or Hotfix compatibility).
 
+## [2.12.106] - 2026-12-04
+### Added
+- Added 12.1.5 hotfix notes for November 24, 2026
+### Changed
+- Updated TOC to 2.12.106
+
+[2.12.106]: https://github.com/alvy023/patch-notes-delivered/releases/tag/v2.12.106
+
 ## [2.12.105] - 2026-12-01
 ### Added
 - Added 12.1.7 patch notes for Echoes of the Worldcore Content Update
