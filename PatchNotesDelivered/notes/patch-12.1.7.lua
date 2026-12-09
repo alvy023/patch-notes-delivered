@@ -103,7 +103,7 @@ Housing
     • Winter Veil Pine Tree decor can now be added to the Housing catalog.
 
 Omnium Folio
-    • Fixed an issue where the Runes could target an out of combat creature if the
+    • Fixed an issue where the Runes could target an out-of-combat creature if the
       main target became immune for any reason.
 
 Quests
