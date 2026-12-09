@@ -9,7 +9,7 @@
 --- Max line length [90] -----------------------------------------------------------------
 PatchNotesDelivered_Notes_1215 = {
     version = "12.1.7",
-    build = "71319",
+    build = "71368",
     hotfix = 12,
     gameChangesHotfixes = {
         {
