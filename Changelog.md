@@ -10,7 +10,7 @@ and this project adheres to a specific versioning schema: `A.B.C` where:
 
 ## [2.12.106] - 2026-12-09
 ### Added
-- Added 12.1.7 hotfix notes for December 8, 2026
+- Added 12.1.7 hotfix notes for December 2026 up to the 8th
 ### Changed
 - Updated TOC to 2.12.106
 

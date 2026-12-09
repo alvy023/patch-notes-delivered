@@ -10,160 +10,143 @@
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
     build = "71368",
-    hotfix = 1,
-    -- gameChangesHotfixes/gameChangesPatch/addonChanges are arrays of dated entries,
-    -- newest first:
-    --     {
-    --         date = "Month D, YYYY",
-    --         text = [[
-    --     ]],
-    --         images = { -- optional; omit the field entirely when an entry has none
-    --             { token = "1", path = "Interface\\AddOns\\PatchNotesDelivered\\media\\<version>\\<file>",
-    --               width = <px>, height = <px>, caption = "..." }, -- caption is optional
-    --         },
-    --     },
-    -- Reference an image inline within text by putting "[[img:1]]" on its own line,
-    -- matching the token above.
+    hotfix = 4,
     gameChangesHotfixes = {
         {
             date = "December 8, 2026",
             text = [=[
 Dungeons and Raids
-        • The Nighthold
-            > Gul’dan
-                + Fixed an issue where The Demon Within could fail to cast Will of the
-                  Demon Within, blocking progression of the encounter.
+    • The Nighthold
+        > Gul’dan
+            + Fixed an issue where The Demon Within could fail to cast Will of the
+              Demon Within, blocking progression of the encounter.
 
-    Housing
-        • The Runed Night Fae Font and the Valdrakken Walkway Arch now have subcategories
-          (blank and fences) to help in locating them by type.
+Housing
+    • The Runed Night Fae Font and the Valdrakken Walkway Arch now have subcategories
+      (blank and fences) to help in locating them by type.
 
-    Omnium Folio
-        • Fixed an issue where Rune of Critical Mass could cause a targeted enemy to enter
-          combat when Rune of Unleashed Fire triggered on another enemy.
-        • Fixed an issue that caused damage dealers to have fewer Omnium Folio procs than
-          tanks and healers.
+Omnium Folio
+    • Fixed an issue where Rune of Critical Mass could cause a targeted enemy to enter
+      combat when Rune of Unleashed Fire triggered on another enemy.
+    • Fixed an issue that caused damage dealers to have fewer Omnium Folio procs than
+      tanks and healers.
 
-    Talebound
-        • Fixed an issue where the portals at the end of a tale would sometimes repeat the
-          current tale or not appear properly.
-        • The books in the Quillgrave library that allow players to re-experience the
-          Storyteller’s stories will now correctly display their visuals based on how many
-          stories have been collected in each tale.
-        • The Arcanist tutorial in Quillgrave no longer requires clicking the Alkahest
-          unlock in order to pick up the Arcanist's Potion on the worktable.
-        • Darkhaven
-            > Konrad von Sonnesheim will now pull the player back into the battle if they
-              end up stuck behind the Phalanx.
-        • Greywake’s Expedition
-            > Fixed an issue where Zzyg'th would remain unattackable after completing the
-              Naga Shrines.
-        • Grove of the Night Court
-            > Fixed an issue where Fear of Heights would not light up the feathers for all
-              players in the party.
+Talebound
+    • Fixed an issue where the portals at the end of a tale would sometimes repeat the
+      current tale or not appear properly.
+    • The books in the Quillgrave library that allow players to re-experience the
+      Storyteller’s stories will now correctly display their visuals based on how many
+      stories have been collected in each tale.
+    • The Arcanist tutorial in Quillgrave no longer requires clicking the Alkahest
+      unlock in order to pick up the Arcanist's Potion on the worktable.
+    • Darkhaven
+        > Konrad von Sonnesheim will now pull the player back into the battle if they
+          end up stuck behind the Phalanx.
+    • Greywake’s Expedition
+        > Fixed an issue where Zzyg'th would remain unattackable after completing the
+          Naga Shrines.
+    • Grove of the Night Court
+        > Fixed an issue where Fear of Heights would not light up the feathers for all
+          players in the party.
             ]=],
         },
         {
             date = "December 7, 2026",
             text = [=[
 Characters
-        • Fixed an issue where typing lol caused your character to punch the air.
-          Apparently, the joke hit harder than intended.
+    • Fixed an issue where typing lol caused your character to punch the air.
+      Apparently, the joke hit harder than intended.
 
-    Classes
-        • Hunter
-            > Hunters with the Animal Companion talent acquired should now have access to
-              their bonus pet slot in the Stable UI.
+Classes
+    • Hunter
+        > Hunters with the Animal Companion talent acquired should now have access to
+          their bonus pet slot in the Stable UI.
 
-    Dungeons and Raids
-        • The Venomous Abyss
-            > Ula’tek
-                + [With weekly realm maintenance] Fixed an issue where Blightscale Spawn
-                  in Stage 02 could not be picked up after removing Hardened on
-                  Mythic difficulty.
+Dungeons and Raids
+    • The Venomous Abyss
+        > Ula’tek
+            + [With weekly realm maintenance] Fixed an issue where Blightscale Spawn
+              in Stage 02 could not be picked up after removing Hardened on
+              Mythic difficulty.
 
-    Items
-        • Fixed an issue that prevented players from reapplying Vantus Runes after losing
-          their buff.
-        • Fixed a texture issue on the Primeval Skyfriend mount.
+Items
+    • Fixed an issue that prevented players from reapplying Vantus Runes after losing
+      their buff.
+    • Fixed a texture issue on the Primeval Skyfriend mount.
 
-    Lorewalking
-        • Jaina: Tides of War
-            > Fixed an issue that prevented players from speaking with Vereesa during a
-              step in the Bombing of Theramore scenario.
+Lorewalking
+    • Jaina: Tides of War
+        > Fixed an issue that prevented players from speaking with Vereesa during a
+          step in the Bombing of Theramore scenario.
 
-    Omnium Folio
-        • Fixed an issue that prevented Rune of Unleashed Fire from triggering on targets
-          already affected by Rune of Lingering.
-        • Fixed an issue where procs that failed due to invalid targets could interfere
-          with Rune of Unleashed Fire’s intended Real Procs Per Minute (RPPM), resulting
-          in fewer procs than expected.
+Omnium Folio
+    • Fixed an issue that prevented Rune of Unleashed Fire from triggering on targets
+      already affected by Rune of Lingering.
+    • Fixed an issue where procs that failed due to invalid targets could interfere
+      with Rune of Unleashed Fire’s intended Real Procs Per Minute (RPPM), resulting
+      in fewer procs than expected.
 
-    Talebound
-        • GamePadEnabled is now enabled by default.
-        • Fixed an issue where some of the Talebound XP potions required another potion to
-          be used.
+Talebound
+    • GamePadEnabled is now enabled by default.
+    • Fixed an issue where some of the Talebound XP potions required another potion to
+      be used.
 
-    User Interface and Accessibility
-        • Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX
-          11 graphics options were selected.
+User Interface and Accessibility
+    • Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX
+      11 graphics options were selected.
             ]=],
         },
         {
             date = "December 4, 2026",
             text = [=[
 Housing
-        • Winter Veil Pine Tree decor can now be added to the Housing catalog.
+    • Winter Veil Pine Tree decor can now be added to the Housing catalog.
 
-    Omnium Folio
-        • Fixed an issue where the Runes could target an out of combat creature if the
-          main target became immune for any reason.
+Omnium Folio
+    • Fixed an issue where the Runes could target an out of combat creature if the
+      main target became immune for any reason.
 
-    Quests
-        • Fixed an issue where Turalyon could be visible during The Coreway Advance
-          storyline if the character was in-progress on The War Within campaign.
-        • Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on
-          Access Granted and Family Road Trip.
+Quests
+    • Fixed an issue where Turalyon could be visible during The Coreway Advance
+      storyline if the character was in-progress on The War Within campaign.
+    • Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on
+      Access Granted and Family Road Trip.
 
-    Reputation
-        • Fixed an issue where some reputations could reset when engaging in
-          older content.
+Reputation
+    • Fixed an issue where some reputations could reset when engaging in
+      older content.
 
-    User Interface and Accessibility
-        • Fixed an issue that could cause the loss of macros, UI settings, or keybinds.
-            > Developers’ notes: We’re continuing to dig into whether previously lost
-              settings can be restored.
+User Interface and Accessibility
+    • Fixed an issue that could cause the loss of macros, UI settings, or keybinds.
+        > Developers’ notes: We’re continuing to dig into whether previously lost
+          settings can be restored.
             ]=],
         },
         {
             date = "December 2, 2026",
             text = [=[
 Classes
-        • Fixed an issue where players were not gaining Parry or Dodge from their stats.
-        • Death Knight
-            > Fixed an issue that prevented Death Knights from being able to Runeforge.
+    • Fixed an issue where players were not gaining Parry or Dodge from their stats.
+    • Death Knight
+        > Fixed an issue that prevented Death Knights from being able to Runeforge.
 
-    Lorewalking
-        • Jaina: Tides of War
-            > Fixed an issue that prevented players from teleporting from Mount
-              Hyjal to Theramore.
+Lorewalking
+    • Jaina: Tides of War
+        > Fixed an issue that prevented players from teleporting from Mount
+          Hyjal to Theramore.
 
-    Omnium Folio
-        • Fixed an issue where the Runic Archive Orb was dropping from the Echoes of the
-          Worldcore quest line for characters who haven't completed the Omnium Folio
-          introduction quests. For those who have the quest, now they can complete the
-          Omnium Folio introduction or use the skip by interacting with the Magister's
-          Missive on the balcony heading out of Silvermoon City towards the
-          Isle of Quel'Danas.
+Omnium Folio
+    • Fixed an issue where the Runic Archive Orb was dropping from the Echoes of the
+      Worldcore quest line for characters who haven't completed the Omnium Folio
+      introduction quests. For those who have the quest, now they can complete the
+      Omnium Folio introduction or use the skip by interacting with the Magister's
+      Missive on the balcony heading out of Silvermoon City towards the
+      Isle of Quel'Danas.
 
-    World
-        • Fixed an issue that could sometimes cause disconnects in Silvermoon City and in
-          the Venomous Abyss raid.
+World
+    • Fixed an issue that could sometimes cause disconnects in Silvermoon City and in
+      the Venomous Abyss raid.
             ]=],
-        },
-        {
-            date = "December 1, 2026",
-            text = "    Surely all the bugs are in Forever?"
         }
     },
     gameChangesPatch = {
