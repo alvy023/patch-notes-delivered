@@ -29,8 +29,8 @@ Talebound
       normal enemies.
       Over the coming days, we will be making targeted tuning adjustments and clarifying
       mechanics on several bosses, as well as buffing underperforming powers.
-    • The following tuning adjustments in the Red Hollow tutorial and for all Tales on
-      Normal difficulty:
+    • The following tuning adjustments have been made in the Red Hollow tutorial and for 
+      all Tales on Normal difficulty:
         > Enemy health reduced by 20%.
         > Enemy spell damage reduced by 33%.
         > Enemy auto-attack damage reduced by 33%.
