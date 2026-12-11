@@ -9,9 +9,57 @@
 --- Max line length [90] -----------------------------------------------------------------
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
-    build = "71368",
-    hotfix = 4,
+    build = "71401",
+    hotfix = 5,
     gameChangesHotfixes = {
+        {
+            date = "December 9, 2026",
+            text = [=[
+Omnium Folio
+    • Fixed an issue that caused the Omnium Folio quest Seeking Knowledge: Memories and
+      Tales to require exactly 40 Imprinted Tales which could prevent players from
+      completing the quest.
+
+Talebound
+    • Developers’ notes: Now that Talebound has been out for a week, we’re making some
+      tuning adjustments, with the first changes arriving today. These include reducing
+      enemy health and damage in the tutorial and on Normal difficulty, improving
+      underperforming class skills, increasing the rate of Tales of Valor acquisition
+      to encourage build experimentation, and extending stagger duration against
+      normal enemies.
+      Over the coming days, we will be making targeted tuning adjustments and clarifying
+      mechanics on several bosses, as well as buffing underperforming powers.
+    • The following tuning adjustments have been made in the Red Hollow tutorial and for
+      all Tales on Normal difficulty:
+        > Enemy health reduced by 20%.
+        > Enemy spell damage reduced by 33%.
+        > Enemy auto-attack damage reduced by 33%.
+    • Classes
+        > Stagger duration against normal enemies increased to 1 second
+          (was 0.75 seconds).
+        > Witch
+            + Winter Spiders’ large spider damage increased by 20%.
+            + Feline Communions’ Stars damage increased by 15%.
+        > Slayer
+            + Shrapnel Round damage increased by 10%.
+            + Minefield damage increased by 12.5%.
+            + Explosive Shot damage increased by 10%, 7.5%, and 5% at empower levels 1,
+              2, and 3.
+        > Inquisitor
+            + Condemn periodic damage increased by 30%.
+    • Tales of Valor are earned 50% more quickly.
+        > Note: As Scribe talents are unlocked, players are more likely to see 3 choices
+          from Powers within the Tales of the Storyteller. Whenever there are 3 choices,
+          at least one of the choices is guaranteed to be a Scribe power if any unlocked
+          Scribe talents remain. When players have their class fully unlocked, they will
+          always receive 3 choices.
+    • Fixed an issue where players who wandered out of bounds could end up stuck
+      in a loop.
+    • Darkhaven
+        > Fixed an issue where Konrad von Sonnesheim could be pulled from outside
+          the cathedral.
+            ]=],
+        },
         {
             date = "December 8, 2026",
             text = [=[
@@ -54,8 +102,8 @@ Talebound
             date = "December 7, 2026",
             text = [=[
 Characters
-    • Fixed an issue where typing lol caused your character to punch the air.
-      Apparently, the joke hit harder than intended.
+    • Fixed an issue where typing "lol" caused your character to punch the air.
+      > Developers’ notes: Apparently, the joke hit harder than intended.
 
 Classes
     • Hunter
