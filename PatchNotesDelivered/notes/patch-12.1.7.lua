@@ -29,7 +29,7 @@ Talebound
       normal enemies.
       Over the coming days, we will be making targeted tuning adjustments and clarifying
       mechanics on several bosses, as well as buffing underperforming powers.
-    • The following tuning adjustments have been made in the Red Hollow tutorial and for 
+    • The following tuning adjustments have been made in the Red Hollow tutorial and for
       all Tales on Normal difficulty:
         > Enemy health reduced by 20%.
         > Enemy spell damage reduced by 33%.
@@ -102,8 +102,8 @@ Talebound
             date = "December 7, 2026",
             text = [=[
 Characters
-    • Fixed an issue where typing lol caused your character to punch the air.
-      Apparently, the joke hit harder than intended.
+    • Fixed an issue where typing "lol" caused your character to punch the air.
+      > Developers’ notes: Apparently, the joke hit harder than intended.
 
 Classes
     • Hunter
