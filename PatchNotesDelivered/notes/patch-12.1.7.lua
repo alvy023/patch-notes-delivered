@@ -24,8 +24,8 @@ Talebound
     • Developers’ notes: Now that Talebound has been out for a week, we’re making some
       tuning adjustments, with the first changes arriving today. These include reducing
       enemy health and damage in the tutorial and on Normal difficulty, improving
-      underperforming class skills, increasing the rate of Tales of Valor acquisition to
-      encourage build experimentation, and extending stagger duration against
+      underperforming class skills, increasing the rate of Tales of Valor acquisition
+      to encourage build experimentation, and extending stagger duration against
       normal enemies.
       Over the coming days, we will be making targeted tuning adjustments and clarifying
       mechanics on several bosses, as well as buffing underperforming powers.
@@ -35,15 +35,16 @@ Talebound
         > Enemy spell damage reduced by 33%.
         > Enemy auto-attack damage reduced by 33%.
     • Classes
-        > Stagger duration against normal enemies increased to 1 second (was 0.75 seconds).
+        > Stagger duration against normal enemies increased to 1 second
+          (was 0.75 seconds).
         > Witch
             + Winter Spiders’ large spider damage increased by 20%.
             + Feline Communions’ Stars damage increased by 15%.
         > Slayer
             + Shrapnel Round damage increased by 10%.
             + Minefield damage increased by 12.5%.
-            + Explosive Shot damage increased by 10%, 7.5%, and 5% at empower levels
-              1, 2, and 3.
+            + Explosive Shot damage increased by 10%, 7.5%, and 5% at empower levels 1,
+              2, and 3.
         > Inquisitor
             + Condemn periodic damage increased by 30%.
     • Tales of Valor are earned 50% more quickly.
