@@ -28,8 +28,8 @@ Talebound
           by Guard:
             + Konrad von Sonnesheim's Militant Phalanx – Massed Push
     • Greenthistle Wood
-        > The following enemy abilities' crowd control effects no longer occur on
-          Normal difficulty:
+        > The following enemy abilities' crowd control effects no longer occur
+          on Normal difficulty:
             + Noxious Frog and Noxious Toad – Venomous Hop
             + Mobog – Clobber and Charge
         > The following enemy ability should no longer damage players multiple times in
@@ -49,26 +49,26 @@ Talebound
         > Mobog
             + Mobog now waits additional time between attacks on Normal difficulty.
     • Greywake's Expedition
-        > The following enemy ability's crowd control effects no longer occur on
-          Normal difficulty:
+        > The following enemy ability's crowd control effects no longer occur
+          on Normal difficulty:
             + Centurion – Strike
         > The following enemy ability should no longer damage players multiple times in
           quick succession:
             + Faceless Priest – Void Lash
         > Zzyg'th
             + Removed the Spiral Cyclone on Normal difficulty.
-            + Wandering Cyclone no longer spawns during Galeborn Echo on
-              Normal difficulty.
-            + Anglers are no longer a part of the Abyssal Reinforcements on
-              Normal difficulty.
+            + Wandering Cyclone no longer spawns during Galeborn Echo
+              on Normal difficulty.
+            + Anglers are no longer a part of the Abyssal Reinforcements
+              on Normal difficulty.
         > Chathoa
             + Chathoa now uses Gifts from Beyond 3 times on Normal difficulty (was 4).
             + Chathoa no longer uses Spatial Tear while Gifts from Beyond is active.
     • Grove of the Night Court
-        > Fixed an issue where players would be attacked immediately on entering Grove of
-          the Night Court.
-        > The following enemy abilities' crowd control effects no longer occur on
-          Normal difficulty:
+        > Fixed an issue where players would be attacked immediately on entering
+          Grove of the Night Court.
+        > The following enemy abilities' crowd control effects no longer occur
+          on Normal difficulty:
             + Drust Monster – Devouring Blast
             + Gnoll Shaman – Rupture
             + Dryad – Kick
