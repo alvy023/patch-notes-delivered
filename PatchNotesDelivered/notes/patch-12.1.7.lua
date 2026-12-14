@@ -19,8 +19,8 @@ Talebound
     • Powers
         > Glass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).
     • Darkhaven
-        > Fixed an issue where Witch's Coven ability could sometimes reset the Alexandre
-          Dozsenc encounter when used during the Phase 1 to Phase 2 transition.
+        > Fixed an issue where the Witch's Coven ability could sometimes reset the 
+          Alexandre Dozsenc encounter when used during the Phase 1 to Phase 2 transition.
         > The following enemy ability's crowd control effects are now correctly prevented
           by Guard:
             + Vampire Bat – Wicked Dive
@@ -87,7 +87,7 @@ Talebound
             text = [=[
 Omnium Folio
     • Fixed an issue that caused the Omnium Folio quest Seeking Knowledge: Memories and
-      Tales to require exactly 40 Imprinted Tales which could prevent players from
+      Tales to require exactly 40 Imprinted Tales, which could prevent players from
       completing the quest.
 
 Talebound
