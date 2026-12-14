@@ -19,12 +19,12 @@ Talebound
     • Powers
         > Glass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).
     • Darkhaven
-        > Fixed an issue where Witch’s Coven ability could sometimes reset the Alexandre
+        > Fixed an issue where Witch's Coven ability could sometimes reset the Alexandre
           Dozsenc encounter when used during the Phase 1 to Phase 2 transition.
-        > The following enemy ability’s crowd control effects are now correctly prevented
+        > The following enemy ability's crowd control effects are now correctly prevented
           by Guard:
             + Vampire Bat – Wicked Dive
-        > The following enemy ability’s crowd control effects are no longer prevented
+        > The following enemy ability's crowd control effects are no longer prevented
           by Guard:
             + Konrad von Sonnesheim's Militant Phalanx – Massed Push
     • Greenthistle Wood
@@ -38,7 +38,7 @@ Talebound
         > Ylska
             + Wolves no longer cast Howl on Normal difficulty.
             + Brood Mothers spawn fewer Spitterlings on Normal difficulty.
-            + Ylska calls fewer familiars on phase transition on Normal difficulty.
+            + Ylska calls fewer Familiars on the phase transition on Normal difficulty.
             + There is a cap to how many Spitterlings or Familiars can be present on the
               battlefield on Normal difficulty.
         > Granny
@@ -73,7 +73,7 @@ Talebound
             + Gnoll Shaman – Rupture
             + Dryad – Kick
         > Maernok
-            + Reduced the strength of nightmare attacks on Normal.
+            + Reduced the strength of nightmare attacks on Normal difficulty.
             + Reduced the strength of the Dread barrier.
             + Reduced the number and frequency of orbs during Woe's Embrace.
         > Tilywth
