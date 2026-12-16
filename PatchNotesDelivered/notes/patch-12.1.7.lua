@@ -10,8 +10,57 @@
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
     build = "71423",
-    hotfix = 6,
+    hotfix = 7,
     gameChangesHotfixes = {
+        {
+            date = "December 15, 2026",
+            text = [=[
+Items
+    • Shadowbound Storybook can no longer be ridden while indoors.
+
+Omnium Folio
+    • Damage and healing runes increased by 200%.
+    • Rune of Empowerment's effect increased to 50% (was 20%).
+        > Developers’ notes: With the larger jump in item level from Season 1 to Season 2,
+          the base values of the Omnium Folio did not maintain the relative power we
+          expected it to be at in 12.1.7. We are adjusting the base tuning which will also
+          bring up the new Rune of Critical Mass. The stat runes were slightly more
+          powerful than we intended in 12.1 compared to the damage runes so Rune of
+          Empowerment was set at a lower % in 12.1.7. With the damage increase we are
+          bringing up Rune of Empowerment as well but at a smaller amount.
+
+Reputation
+    • Fixed an issue that caused Nightfallen reputation to reset. Affected characters have
+      had their reputation restored to Exalted. Additionally, newly created Nightborne
+      characters will automatically have Exalted reputation with the Nightfallen for the
+      duration of the Echoes of the Worldcore.
+
+Talebound
+    • Whenever an extra life is expended, the reviving player will now receive four
+      additional potions.
+    • Darkhaven
+        > Resolved an issue where killing the priests too quickly during Konrad's Hymn of
+          the Undying phase would prevent him from leaving the phase.
+    • Greenthistle Wood
+        > Mobog
+            + Added a visual indicator for safe locations during Mobog Smash!
+    • Grove of the Night Court
+        > Maernok
+            + Added a trail of light from Light Eaters when they are granting the
+              Nightmare King immunity.
+        > Tilywth
+            + Added additional visual effects and UI highlights to Puck's Discordant Fire
+              cast to highlight its importance.
+            + Added UI highlights to Fairy Courtier's Awaken spell to highlight
+              its importance.
+            + Added additional visual effects to Queen's Awakening to highlight its role
+              in the encounter.
+
+Feast of Winter Veil
+    • The Dreaming Festive Reindeer is no longer napping at impossible-to-reach altitudes
+      and has returned to the ground.
+            ]=],
+        },
         {
             date = "December 11, 2026",
             text = [=[
