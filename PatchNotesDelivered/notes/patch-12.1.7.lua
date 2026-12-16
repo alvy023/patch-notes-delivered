@@ -33,7 +33,7 @@ Reputation
     • Fixed an issue that caused Nightfallen reputation to reset. Affected characters have
       had their reputation restored to Exalted. Additionally, newly created Nightborne
       characters will automatically have Exalted reputation with the Nightfallen for the
-      duration of the Echoes of the Worldcore
+      duration of the Echoes of the Worldcore.
 
 Talebound
     • Whenever an extra life is expended, the reviving player will now receive four
