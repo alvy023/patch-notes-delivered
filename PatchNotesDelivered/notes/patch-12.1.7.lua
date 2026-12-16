@@ -51,7 +51,7 @@ Talebound
         > Tilywth
             + Added additional visual effects and UI highlights to Puck's Discordant Fire
               cast to highlight its importance.
-            + Added UI highlights to Fairy Courtier's Awaken spell to highlight
+            + Added UI highlights to Faerie Courtier's Awaken spell to highlight
               its importance.
             + Added additional visual effects to Queen's Awakening to highlight its role
               in the encounter.
@@ -68,7 +68,7 @@ Talebound
     • Powers
         > Glass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).
     • Darkhaven
-        > Fixed an issue where the Witch's Coven ability could sometimes reset the 
+        > Fixed an issue where the Witch's Coven ability could sometimes reset the
           Alexandre Dozsenc encounter when used during the Phase 1 to Phase 2 transition.
         > The following enemy ability's crowd control effects are now correctly prevented
           by Guard:
