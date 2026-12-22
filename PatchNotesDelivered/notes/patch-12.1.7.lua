@@ -30,7 +30,7 @@ Items
       converted at the Matrix Catalyst. Players can now convert previously affected gear.
 
 Talebound
-    • Fixed an issue where the listed number of Ducat's required for some items from the
+    • Fixed an issue where the listed number of Ducats required for some items from the
       Traveling Raven didn't match the achievements value.
     • Potions will now convert to Alkahest after defeating the Storyteller instead of when
       players leave the story.
