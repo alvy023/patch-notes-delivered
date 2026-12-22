@@ -31,7 +31,7 @@ Items
 
 Talebound
     • Fixed an issue where the listed number of Ducats required for some items from the
-      Traveling Raven didn't match the achievements value.
+      Traveling Raven didn't match the achievements' value.
     • Potions will now convert to Alkahest after defeating the Storyteller instead of when
       players leave the story.
             ]=],
