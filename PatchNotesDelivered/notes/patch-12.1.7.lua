@@ -9,9 +9,33 @@
 --- Max line length [90] -----------------------------------------------------------------
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
-    build = "71423",
-    hotfix = 7,
+    build = "71586",
+    hotfix = 8,
     gameChangesHotfixes = {
+        {
+            date = "December 21, 2026",
+            text = [=[
+Housing
+    • [With weekly maintenance] Fixed an issue that sometimes caused decor to rotate
+      when saving.
+
+Items
+    • [With weekly maintenance] Nebulous Voidcaches obtained from the Traveling Raven can
+      now be looted even when players have reached their weekly Nebulous Voidcore cap.
+      Players who previously opened an affected cache will receive a new Warbound cache
+      containing an uncapped Nebulous Voidcore, mailed to the first character they log
+      into following the weekly reset. Any caches currently held by players will no longer
+      count toward their weekly cap after the reset.
+    • Fixed an issue where gear from boxes purchased from the Traveling Raven could not be
+      converted at the Matrix Catalyst. Players can now convert previously affected gear.
+
+Talebound
+    • Fixed an issue where the listed number of Ducats required for some items from the
+      Traveling Raven didn't match the achievements' value.
+    • Potions will now convert to Alkahest after defeating the Storyteller instead of when
+      players leave the story.
+            ]=],
+        },
         {
             date = "December 15, 2026",
             text = [=[
