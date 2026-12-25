@@ -8,7 +8,7 @@ and this project adheres to a specific versioning schema: `A.B.C` where:
 - **B** (Game Major): Tracks the WoW Game’s Major version (e.g., 12 in 12.0.0).
 - **C** (Iteration): Increments on every release update (Minor, Patch, or Hotfix compatibility).
 
-## [2.12.111] - 2026-12-24
+## [2.12.111] - 2026-12-25
 ### Added
 - Added 12.1.7 hotfix notes for December 21, 2026
 ### Changed
