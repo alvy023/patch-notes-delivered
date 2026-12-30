@@ -10,7 +10,7 @@
 PatchNotesDelivered_Notes_1217 = {
     version = "12.1.7",
     build = "71586",
-    hotfix = 8,
+    hotfix = 9,
     gameChangesHotfixes = {
         {
             date = "December 21, 2026",
